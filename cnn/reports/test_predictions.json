@@ -1,0 +1,156 @@
+[
+  {
+    "image_id": "0_005",
+    "true": "empty",
+    "predicted": "resistor_only",
+    "scores_un calibrated": [
+      0.0,
+      0.99929,
+      0.00071,
+      0.0
+    ]
+  },
+  {
+    "image_id": "0_006",
+    "true": "empty",
+    "predicted": "resistor_only",
+    "scores_un calibrated": [
+      0.00012,
+      0.99952,
+      0.00035,
+      0.0
+    ]
+  },
+  {
+    "image_id": "1_009",
+    "true": "resistor_only",
+    "predicted": "resistor_only",
+    "scores_un calibrated": [
+      0.0,
+      0.99945,
+      0.00055,
+      0.0
+    ]
+  },
+  {
+    "image_id": "1_010",
+    "true": "resistor_only",
+    "predicted": "resistor_only",
+    "scores_un calibrated": [
+      0.0,
+      0.9993,
+      0.0007,
+      0.0
+    ]
+  },
+  {
+    "image_id": "1_019",
+    "true": "resistor_only",
+    "predicted": "resistor_only",
+    "scores_un calibrated": [
+      0.00278,
+      0.99274,
+      0.0044,
+      8e-05
+    ]
+  },
+  {
+    "image_id": "1_020",
+    "true": "resistor_only",
+    "predicted": "resistor_only",
+    "scores_un calibrated": [
+      0.00429,
+      0.98807,
+      0.00743,
+      0.0002
+    ]
+  },
+  {
+    "image_id": "2_009",
+    "true": "led_only",
+    "predicted": "led_only",
+    "scores_un calibrated": [
+      0.0,
+      0.31423,
+      0.68296,
+      0.00281
+    ]
+  },
+  {
+    "image_id": "2_010",
+    "true": "led_only",
+    "predicted": "resistor_only",
+    "scores_un calibrated": [
+      0.0,
+      0.5853,
+      0.41389,
+      0.00081
+    ]
+  },
+  {
+    "image_id": "2_019",
+    "true": "led_only",
+    "predicted": "led_only",
+    "scores_un calibrated": [
+      0.0,
+      0.1015,
+      0.76025,
+      0.13825
+    ]
+  },
+  {
+    "image_id": "2_020",
+    "true": "led_only",
+    "predicted": "led_only",
+    "scores_un calibrated": [
+      0.0,
+      0.16661,
+      0.74345,
+      0.08995
+    ]
+  },
+  {
+    "image_id": "3_009",
+    "true": "resistor_and_led",
+    "predicted": "resistor_and_led",
+    "scores_un calibrated": [
+      0.0,
+      0.13596,
+      0.42403,
+      0.44001
+    ]
+  },
+  {
+    "image_id": "3_010",
+    "true": "resistor_and_led",
+    "predicted": "resistor_and_led",
+    "scores_un calibrated": [
+      0.0,
+      0.10226,
+      0.38782,
+      0.50992
+    ]
+  },
+  {
+    "image_id": "3_019",
+    "true": "resistor_and_led",
+    "predicted": "resistor_and_led",
+    "scores_un calibrated": [
+      0.0,
+      0.03051,
+      0.26368,
+      0.7058
+    ]
+  },
+  {
+    "image_id": "3_020",
+    "true": "resistor_and_led",
+    "predicted": "resistor_and_led",
+    "scores_un calibrated": [
+      0.0,
+      0.01349,
+      0.16982,
+      0.81669
+    ]
+  }
+]

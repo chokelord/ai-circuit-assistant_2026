@@ -1,37 +1,32 @@
-# ACAI GitHub 공개 체크리스트 (2026-12-03)
+# GitHub 공개 전 체크리스트 (업데이트 2026-12-03)
 
-## 1. 이번 ZIP으로 바로 공개할 수 있는 자료
+## 이번 ZIP에 실제로 포함됨
 
-- `README.md`: 시제품 개요, 실제 vs 모의, 기술 스택, 현재 실험 수치.
-- `docs/`: 설계·문제 정의·실험 및 한계·개발 기록·공개 검토 문서.
-- `docs/recorded-metrics.json`: 실제 과거 실험에서 **보고된 집계 수치만** 저장.
-- `tools/`와 `tests/`: **이번 포트폴리오 문서 검증을 위해 신규 작성한 도구**. 원본 시제품 구동 코드가 아니다.
+- `cnn/models/composition_cnn.pt`: 원본 PyTorch 체크포인트.
+- `cnn/scripts/`: 모델 정의·전처리·추론·훈련·데이터 검증/픽셀 라벨 도구.
+- `cnn/dataset/raw/`: 원본 촬영 JPEG 66장과 수신 메타데이터 JSON.
+- `cnn/dataset/annotations/`, `cnn/dataset/pixel_labels/`, `cnn/dataset/splits/`: 수동 라벨/부분 픽셀 라벨/분할 목록.
+- `cnn/reports/`: 원본 epoch 로그 및 테스트·검증 예측, 모델 평가 수치.
+- `docs/`: 프로젝트 경력과 증거 구분, 보안·모델 재현 결과.
 
-## 2. 반드시 확보하면 좋은 실제 원본
+## 여전히 확보되지 않은 원본
 
-| 우선순위 | 파일 / 자료 | 공개 전 확인 |
-|---|---|---|
-| 1 | `composition_cnn.pt` 및 v141 `scripts/model.py`, `common.py`, `predict.py` | 모델 권리, 의존 라이브러리, 학습/전처리 기록, 공개 동의 |
-| 1 | Streamlit `app.py`, `core/`, 모델 어댑터 등 실제 사용한 코드 | API 키, ngrok 주소, 인증값, 숨겨진 토큰, 라이선스 |
-| 1 | ESP32-S3 카메라 펌웨어 및 Windows 수신 GUI 코드 | 와이파이 이름/암호·하드웨어 핀맵·원본 권리 |
-| 1 | 실제 촬영 프레임 사진, GUI 및 Streamlit 스크린샷 | 개인 이름·접속 주소, 사람 얼굴/메타데이터 마스킹 |
-| 2 | 66장 이미지 + 좌표 정답/파일 대응표, 분할 인덱스 | 공개 가능성과 같은 배치의 독립 분할 확인 |
-| 2 | 35 epoch 손실·정확도 로그, 14장 시험 결과, confusion matrix | 재현 가능한 평가 환경·시드·버전 |
-| 2 | 실제 작동 시연 영상 또는 GIF | 타인 음성·배경·개인 정보·개발 URL 제거 |
-| 3 | LLM 성공 호출 로그(생성 시) | API 키 절대 금지, 사용자 입력/토큰값 공개 범위 확인 |
+- ESP32-S3 펌웨어, Windows GUI 수신·저장 코드, 최종 Streamlit `app.py` 등 전체 동작 소스.
+- 실제 LLM API 성공 JSON 로그 및 보호 회로 기반 전기 계측 로그.
+- 최종 발표·수상 결과를 확인할 증거, 시제품 작동 영상.
 
-## 3. 반드시 제외 또는 변경
+## 공개 전 반드시 사람이 확인
 
-- `.env`, API 키, ngrok authtoken·개발 도메인, Wi-Fi 비밀번호, 세션 비밀번호, 개인 정보.
-- 발표 PPT에 들어 있는 실제 유효 접속 URL/QR (공개용이면 예시로 치환).
-- 수업/학교/팀원의 공개 허가가 없는 자료, 저작권이 있는 외부 이미지.
-- 개인 학번·연락처·다른 사람의 얼굴 및 실물 위치 정보.
-- 모의 측정값을 **실제 측정**으로, 저장된 예측 결과 재생을 **실시간 CNN 추론**으로 표기하는 설명.
+- [ ] 팀원, 학교, 공모전 및 사진/모델 원저작자의 공개 허가.
+- [ ] 이미지·원본 메타데이터에서 개인 식별 정보 및 장치 고유값을 최종 점검.
+- [ ] ngrok 토큰, 비밀번호, Wi-Fi 비밀, API 키, `.env` 비공개 확인.
+- [ ] 원본 `.bat`/`.ps1` 설치 스크립트의 외부 다운로드 동작 확인; 필요 없으면 공개에서 제외.
+- [ ] 모델이 실험용 4종 구성 분류이지 안전 판정기가 아님을 명시.
+- [ ] 훈련 재실행 전 원본 모델 가중치 백업.
 
-## 4. GitHub Desktop 업로드
+### 기존 GitHub Desktop 저장소에 반영하기
 
-1. ZIP 압축 해제 후 `ai-circuit-assistant/` **폴더 자체**를 GitHub Desktop에서 **File → Add Local Repository**로 선택.
-2. 기존 Git 저장소가 아니라면 **Create a Repository**를 선택.
-3. 공개 전 위 권리·비밀정보 확인을 완료. 이후 **Publish repository**를 선택.
-4. 초기에는 비공개로 올린 뒤 사진과 소스 검수를 마치면 공개로 바꾸는 방법이 안전.
-5. 원본 코드/모델이 없을 때 README가 `documentation-first`라고 설명하는 이유를 유지.
+1. 최신 ZIP을 별도 폴더에 압축 해제한다.
+2. 압축 해제한 `ai-circuit-assistant` 폴더의 **내용물 전체**를 기존 로컬 `ai-circuit-assistant_2026` 저장소 폴더 루트로 복사/덮어쓴다. `.git` 디렉터리는 건드리지 않는다.
+3. GitHub Desktop → Current repository에서 `ai-circuit-assistant_2026` 선택 → Changes에 새 `cnn/`과 수정된 README/docs가 뜨는지 확인.
+4. `Commit to main` → `Push origin`. 이미 만들어 둔 GitHub 저장소를 다시 생성할 필요는 없다.

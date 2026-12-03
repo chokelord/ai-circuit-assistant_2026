@@ -39,7 +39,7 @@ def main() -> int:
         for e in errs:
             print('FAIL:', e)
         return 1
-    print('PASS: 66 images, splits 38/14/14, val 11/14, test 10/14, three historical cases.')
+    print('PASS: 66 images, splits 38/14/14, val 10/14, test 11/14, three historical cases.')
     print('NOTE: This checks arithmetic/metadata ONLY; it does NOT run a CNN or measure real hardware.')
     return 0
 

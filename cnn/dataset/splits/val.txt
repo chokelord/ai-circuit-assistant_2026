@@ -1,0 +1,14 @@
+dataset/raw/0/20261130T161044_001675Z_fbcbc8_session_001.jpg
+dataset/raw/0/20261130T161048_073023Z_c3eaaa_session_001.jpg
+dataset/raw/1/20261130T161348_815303Z_c25105_session_001.jpg
+dataset/raw/1/20261130T161403_707230Z_0ad40e_session_001.jpg
+dataset/raw/1/20261130T161639_702944Z_f7a655_session_001.jpg
+dataset/raw/1/20261130T161932_790856Z_fcc53c_session_001.jpg
+dataset/raw/2/20261130T162308_111627Z_7d5c9a_session_001.jpg
+dataset/raw/2/20261130T162318_619061Z_7b4c0b_session_001.jpg
+dataset/raw/2/20261130T162453_431923Z_3e7067_session_001.jpg
+dataset/raw/2/20261130T162523_716582Z_df6ed2_session_001.jpg
+dataset/raw/3/20261130T163224_149790Z_0137b2_session_001.jpg
+dataset/raw/3/20261130T163258_455263Z_aa2c82_session_001.jpg
+dataset/raw/3/20261130T163607_380834Z_96a1dc_session_001.jpg
+dataset/raw/3/20261130T163623_725084Z_436d8b_session_001.jpg

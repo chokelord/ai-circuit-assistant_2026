@@ -1,0 +1,22 @@
+{
+  "task": "image composition only: 0 empty / 1 resistor / 2 led / 3 both",
+  "labels": [
+    "empty",
+    "resistor_only",
+    "led_only",
+    "resistor_and_led"
+  ],
+  "train_images": 38,
+  "val_images": 14,
+  "test_images": 14,
+  "case_group_split_verified": true,
+  "best_epoch_by_validation": 26,
+  "validation_accuracy": 0.7143,
+  "test_accuracy_held_out": 0.7857,
+  "training_seconds": 22.6,
+  "epochs_requested": 35,
+  "seed": 21,
+  "pixel_endpoints_inferred": false,
+  "electrical_safety_predicted": false,
+  "note": "Softmax scores are uncalibrated; 14 test images represent only 7 independent layouts."
+}

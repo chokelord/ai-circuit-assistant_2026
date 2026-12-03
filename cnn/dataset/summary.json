@@ -1,0 +1,31 @@
+{
+  "dataset_version": "2.0",
+  "source_zip": "새 압축(ZIP) 폴더.zip",
+  "total_images": 66,
+  "total_cases": 33,
+  "images_per_class": {
+    "0": 6,
+    "1": 20,
+    "2": 20,
+    "3": 20
+  },
+  "cases_per_class": {
+    "0": 3,
+    "1": 10,
+    "2": 10,
+    "3": 10
+  },
+  "images_per_split": {
+    "train": 38,
+    "val": 14,
+    "test": 14
+  },
+  "class_3_connected_cases": 5,
+  "class_3_disconnected_cases": 5,
+  "label_coverage_images": 66,
+  "image_pixel_bboxes_verified": 0,
+  "image_pixel_terminal_positions_verified": 0,
+  "electrical_measurement_cases": 0,
+  "hole_coordinates_source": "experimenter_user_message",
+  "pairing_assumption": "2 images per circuit, timestamp ascending within category"
+}

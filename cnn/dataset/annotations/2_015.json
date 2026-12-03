@@ -1,0 +1,66 @@
+{
+  "schema_version": "2.0",
+  "image_id": "2_015",
+  "image_path": "dataset/raw/2/20261130T162432_862213Z_ba8e3d_session_001.jpg",
+  "original_metadata_path": "dataset/raw/2/20261130T162432_862213Z_ba8e3d_session_001.json",
+  "source_zip": "새 압축(ZIP) 폴더.zip",
+  "class_id": 2,
+  "class_name": "led_only",
+  "case_id": "2_case_08",
+  "case_number": 8,
+  "shot_in_case": 1,
+  "split": "train",
+  "image_width": 800,
+  "image_height": 600,
+  "components": [
+    {
+      "id": "LED1",
+      "type": "led",
+      "terminal_1": {
+        "original": "21f",
+        "canonical": "F21",
+        "column": 21,
+        "row": "F",
+        "row_index": 5,
+        "group": "FJ",
+        "node_id": "N21_FJ",
+        "pixel_xy": null,
+        "pixel_annotation_status": "not_labeled",
+        "hole_source": "user_recorded_physical_insertion",
+        "electrically_measured": false
+      },
+      "terminal_2": {
+        "original": "23f",
+        "canonical": "F23",
+        "column": 23,
+        "row": "F",
+        "row_index": 5,
+        "group": "FJ",
+        "node_id": "N23_FJ",
+        "pixel_xy": null,
+        "pixel_annotation_status": "not_labeled",
+        "hole_source": "user_recorded_physical_insertion",
+        "electrically_measured": false
+      },
+      "electrical_polarity": "not_provided",
+      "pixel_bbox_xyxy": null,
+      "pixel_bbox_status": "not_manually_verified"
+    }
+  ],
+  "connection": {
+    "inter_component_shared_node": null,
+    "shared_nodes": [],
+    "connection_label": "not_applicable",
+    "basis": "only_zero_or_one_component"
+  },
+  "label_provenance": {
+    "class": "user_explained_zip_folder",
+    "hole_positions": "user_supplied_list_in_chronological_case_order",
+    "pairing": "sorted_capture_timestamp_two_consecutive_photos_per_layout",
+    "hole_mapping_confirmed_by_user_report": true,
+    "physical_hole_position_independently_verified_from_pixels": false,
+    "camera_pixel_terminal_coordinates_verified": false,
+    "node_mapping": "standard_breadboard_A_to_E_and_F_to_J_same_number",
+    "electrical_probing_performed": false
+  }
+}

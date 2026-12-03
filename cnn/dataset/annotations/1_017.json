@@ -1,0 +1,66 @@
+{
+  "schema_version": "2.0",
+  "image_id": "1_017",
+  "image_path": "dataset/raw/1/20261130T161639_702944Z_f7a655_session_001.jpg",
+  "original_metadata_path": "dataset/raw/1/20261130T161639_702944Z_f7a655_session_001.json",
+  "source_zip": "새 압축(ZIP) 폴더.zip",
+  "class_id": 1,
+  "class_name": "resistor_only",
+  "case_id": "1_case_09",
+  "case_number": 9,
+  "shot_in_case": 1,
+  "split": "val",
+  "image_width": 800,
+  "image_height": 600,
+  "components": [
+    {
+      "id": "R1",
+      "type": "resistor",
+      "terminal_1": {
+        "original": "19c",
+        "canonical": "C19",
+        "column": 19,
+        "row": "C",
+        "row_index": 2,
+        "group": "AE",
+        "node_id": "N19_AE",
+        "pixel_xy": null,
+        "pixel_annotation_status": "not_labeled",
+        "hole_source": "user_recorded_physical_insertion",
+        "electrically_measured": false
+      },
+      "terminal_2": {
+        "original": "22c",
+        "canonical": "C22",
+        "column": 22,
+        "row": "C",
+        "row_index": 2,
+        "group": "AE",
+        "node_id": "N22_AE",
+        "pixel_xy": null,
+        "pixel_annotation_status": "not_labeled",
+        "hole_source": "user_recorded_physical_insertion",
+        "electrically_measured": false
+      },
+      "electrical_polarity": "not_applicable",
+      "pixel_bbox_xyxy": null,
+      "pixel_bbox_status": "not_manually_verified"
+    }
+  ],
+  "connection": {
+    "inter_component_shared_node": null,
+    "shared_nodes": [],
+    "connection_label": "not_applicable",
+    "basis": "only_zero_or_one_component"
+  },
+  "label_provenance": {
+    "class": "user_explained_zip_folder",
+    "hole_positions": "user_supplied_list_in_chronological_case_order",
+    "pairing": "sorted_capture_timestamp_two_consecutive_photos_per_layout",
+    "hole_mapping_confirmed_by_user_report": true,
+    "physical_hole_position_independently_verified_from_pixels": false,
+    "camera_pixel_terminal_coordinates_verified": false,
+    "node_mapping": "standard_breadboard_A_to_E_and_F_to_J_same_number",
+    "electrical_probing_performed": false
+  }
+}

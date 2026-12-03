@@ -1,0 +1,102 @@
+{
+  "schema_version": "2.0",
+  "image_id": "3_009",
+  "image_path": "dataset/raw/3/20261130T163258_992837Z_ce945a_session_001.jpg",
+  "original_metadata_path": "dataset/raw/3/20261130T163258_992837Z_ce945a_session_001.json",
+  "source_zip": "새 압축(ZIP) 폴더.zip",
+  "class_id": 3,
+  "class_name": "led_and_resistor",
+  "case_id": "3_case_05",
+  "case_number": 5,
+  "shot_in_case": 1,
+  "split": "test",
+  "image_width": 800,
+  "image_height": 600,
+  "components": [
+    {
+      "id": "LED1",
+      "type": "led",
+      "terminal_1": {
+        "original": "1e",
+        "canonical": "E1",
+        "column": 1,
+        "row": "E",
+        "row_index": 4,
+        "group": "AE",
+        "node_id": "N01_AE",
+        "pixel_xy": null,
+        "pixel_annotation_status": "not_labeled",
+        "hole_source": "user_recorded_physical_insertion",
+        "electrically_measured": false
+      },
+      "terminal_2": {
+        "original": "3e",
+        "canonical": "E3",
+        "column": 3,
+        "row": "E",
+        "row_index": 4,
+        "group": "AE",
+        "node_id": "N03_AE",
+        "pixel_xy": null,
+        "pixel_annotation_status": "not_labeled",
+        "hole_source": "user_recorded_physical_insertion",
+        "electrically_measured": false
+      },
+      "electrical_polarity": "not_provided",
+      "pixel_bbox_xyxy": null,
+      "pixel_bbox_status": "not_manually_verified"
+    },
+    {
+      "id": "R1",
+      "type": "resistor",
+      "terminal_1": {
+        "original": "3a",
+        "canonical": "A3",
+        "column": 3,
+        "row": "A",
+        "row_index": 0,
+        "group": "AE",
+        "node_id": "N03_AE",
+        "pixel_xy": null,
+        "pixel_annotation_status": "not_labeled",
+        "hole_source": "user_recorded_physical_insertion",
+        "electrically_measured": false
+      },
+      "terminal_2": {
+        "original": "6a",
+        "canonical": "A6",
+        "column": 6,
+        "row": "A",
+        "row_index": 0,
+        "group": "AE",
+        "node_id": "N06_AE",
+        "pixel_xy": null,
+        "pixel_annotation_status": "not_labeled",
+        "hole_source": "user_recorded_physical_insertion",
+        "electrically_measured": false
+      },
+      "electrical_polarity": "not_applicable",
+      "pixel_bbox_xyxy": null,
+      "pixel_bbox_status": "not_manually_verified"
+    }
+  ],
+  "connection": {
+    "inter_component_shared_node": true,
+    "shared_nodes": [
+      "N03_AE"
+    ],
+    "connection_label": "connected",
+    "basis": "derived_from_hole_labels_and_standard_AE_FJ_node_map",
+    "electrically_measured": false
+  },
+  "label_provenance": {
+    "class": "user_explained_zip_folder",
+    "hole_positions": "user_supplied_list_in_chronological_case_order",
+    "pairing": "sorted_capture_timestamp_two_consecutive_photos_per_layout",
+    "hole_mapping_confirmed_by_user_report": true,
+    "physical_hole_position_independently_verified_from_pixels": false,
+    "camera_pixel_terminal_coordinates_verified": false,
+    "node_mapping": "standard_breadboard_A_to_E_and_F_to_J_same_number",
+    "electrical_probing_performed": false
+  }
+}

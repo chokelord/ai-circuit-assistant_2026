@@ -1,0 +1,28 @@
+{
+  "image_id": "1_004",
+  "image_path": "dataset/raw/1/20261130T161323_044314Z_343973_session_001.jpg",
+  "source": "manual_camera_pixel_annotation",
+  "reviewed": false,
+  "components": [
+    {
+      "id": "R1",
+      "type": "resistor",
+      "terminal_1_hole": "D13",
+      "terminal_2_hole": "D16",
+      "bbox_xyxy": [
+        58,
+        19,
+        661,
+        426
+      ],
+      "terminal_1_xy": [
+        410,
+        289
+      ],
+      "terminal_2_xy": [
+        348,
+        292
+      ]
+    }
+  ]
+}

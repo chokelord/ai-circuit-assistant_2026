@@ -1,0 +1,170 @@
+{
+  "scope": "four-class composition only; not position or safety",
+  "model_file": "cnn/models/composition_cnn.pt",
+  "model_sha256": "0f5c363b424483ebc4b94101a20f12fdde353b22bbace4782155d17fd019f4a5",
+  "checkpoint_best_epoch": 26,
+  "checkpoint_seed": 21,
+  "torch_version": "2.10.0+cpu",
+  "split_case_count": 33,
+  "split_case_isolation": true,
+  "classes": [
+    "empty",
+    "resistor_only",
+    "led_only",
+    "resistor_and_led"
+  ],
+  "splits": {
+    "train": {
+      "count": 38,
+      "correct": 33,
+      "accuracy": 0.868421,
+      "confusion_true_rows_pred_cols": [
+        [
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          12,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          10,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          10
+        ]
+      ],
+      "misclassified_ids": [
+        "0_001",
+        "2_003",
+        "2_004",
+        "3_005",
+        "3_006"
+      ],
+      "matches_saved_predictions": null,
+      "matches_saved_5decimal_softmax": null
+    },
+    "val": {
+      "count": 14,
+      "correct": 10,
+      "accuracy": 0.714286,
+      "confusion_true_rows_pred_cols": [
+        [
+          0,
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          4,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          4
+        ]
+      ],
+      "misclassified_ids": [
+        "0_003",
+        "0_004",
+        "2_007",
+        "2_008"
+      ],
+      "matches_saved_predictions": 14,
+      "matches_saved_5decimal_softmax": 14
+    },
+    "test": {
+      "count": 14,
+      "correct": 11,
+      "accuracy": 0.785714,
+      "confusion_true_rows_pred_cols": [
+        [
+          0,
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          4,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          3,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          4
+        ]
+      ],
+      "misclassified_ids": [
+        "0_005",
+        "0_006",
+        "2_010"
+      ],
+      "matches_saved_predictions": 14,
+      "matches_saved_5decimal_softmax": 14
+    }
+  },
+  "samples": {
+    "1_009": {
+      "ground_truth": "resistor_only",
+      "prediction": "resistor_only",
+      "correct": true,
+      "scores_uncalibrated": {
+        "empty": 0.0,
+        "resistor_only": 0.99945,
+        "led_only": 0.00055,
+        "resistor_and_led": 0.0
+      }
+    },
+    "2_010": {
+      "ground_truth": "led_only",
+      "prediction": "resistor_only",
+      "correct": false,
+      "scores_uncalibrated": {
+        "empty": 0.0,
+        "resistor_only": 0.5853,
+        "led_only": 0.41389,
+        "resistor_and_led": 0.00081
+      }
+    },
+    "3_009": {
+      "ground_truth": "resistor_and_led",
+      "prediction": "resistor_and_led",
+      "correct": true,
+      "scores_uncalibrated": {
+        "empty": 0.0,
+        "resistor_only": 0.13596,
+        "led_only": 0.42403,
+        "resistor_and_led": 0.44001
+      }
+    }
+  }
+}

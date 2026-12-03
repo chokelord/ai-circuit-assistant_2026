@@ -12,3 +12,13 @@
 *.log
 *.db
 *.sqlite3
+
+# Local development and regenerated exports
+.venv/
+cnn/pose_dataset_export/
+cnn/.venv/
+cnn/.pytest_cache/
+*.pyc
+*.pyo
+.DS_Store
+Thumbs.db

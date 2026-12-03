@@ -1,0 +1,11 @@
+{
+  "file": "20261130T161437_510162Z_baa5db_session_001.jpg",
+  "session_id": "session_001",
+  "captured_utc": "20261130T161437_510162Z",
+  "image_size": [
+    800,
+    600
+  ],
+  "origin": "ESP32_HTTP_capture",
+  "label_status": "unverified"
+}
