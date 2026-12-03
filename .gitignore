@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.secret
+**/__pycache__/
+**/.venv/
+**/.pytest_cache/
+**/llm_logs/
+**/ngrok.log
+*.log
+*.db
+*.sqlite3

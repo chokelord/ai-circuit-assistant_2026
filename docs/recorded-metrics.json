@@ -1,0 +1,53 @@
+{
+  "source_type": "reported_experiment_summary_not_recomputed",
+  "as_of": "2026-12-03",
+  "task": "component-composition-classification",
+  "classes": {
+    "0_empty": 6,
+    "1_resistor": 20,
+    "2_led": 20,
+    "3_led_resistor": 20
+  },
+  "images": 66,
+  "capture_groups": 33,
+  "images_per_group": 2,
+  "epochs": 35,
+  "splits": {
+    "train": 38,
+    "validation": 14,
+    "test": 14
+  },
+  "validation_correct": 11,
+  "test_correct": 10,
+  "validation_accuracy": 0.7857142857142857,
+  "test_accuracy": 0.7142857142857143,
+  "location_detection_accuracy": null,
+  "circuit_safety_accuracy": null,
+  "weights_filename_mentioned": "composition_cnn.pt",
+  "weights_in_repository": false,
+  "independent_inference_2026_12_01": {
+    "source": "historical_v141_cpu_test_report_not_recomputed_in_this_repository",
+    "sample_count": 3,
+    "completed_inference_runs": 3,
+    "correct_predictions": 2,
+    "test_samples": [
+      {
+        "id": "1_009",
+        "actual": "resistor_only",
+        "predicted": "resistor_only"
+      },
+      {
+        "id": "2_010",
+        "actual": "led_only",
+        "predicted": "resistor_only"
+      },
+      {
+        "id": "3_009",
+        "actual": "resistor_and_led",
+        "predicted": "resistor_and_led"
+      }
+    ],
+    "preprocess": "RGB 160x120 bilinear float32 /255 without normalization",
+    "streamlit_internal_inference_confirmed": null
+  }
+}
